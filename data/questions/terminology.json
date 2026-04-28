@@ -1,0 +1,123 @@
+{
+  "categoryId": "terminology",
+  "label": { "ko": "관광학 기본 용어", "en": "Tourism Terminology" },
+  "questions": [
+    {
+      "id": "term-001",
+      "q": {
+        "ko": "관광의 정의와 관광과 여행의 차이를 설명하시오.",
+        "en": "Define tourism and explain the difference between tourism and travel."
+      },
+      "a": {
+        "ko": "관광(Tourism)은 일상 생활권을 벗어나 자발적으로 이동하며 여가, 위락, 문화체험 등을 목적으로 하는 행위로, 24시간 이상 체류하고 비상주 방문자가 수행하는 활동입니다(UN 세계관광기구 WTO 정의). 여행(Travel)은 단순히 장소 이동 행위로, 관광보다 넓은 개념입니다(비즈니스, 이민 포함). 관광은 여행의 하위 개념으로 여가·위락 목적이 핵심입니다.",
+        "en": "Tourism (UN-WTO definition) refers to the activities of persons traveling to and staying in places outside their usual environment for more than 24 hours for leisure, recreation, and cultural experience. Travel is a broader concept covering any movement from one place to another, including business trips and migration. Tourism is a subset of travel, with leisure and recreation as its core purpose."
+      },
+      "tags": ["관광의 정의", "WTO", "여행", "tourism definition", "UNWTO", "travel vs tourism"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "term-002",
+      "q": {
+        "ko": "인바운드 관광, 아웃바운드 관광, 국내 관광의 개념을 설명하시오.",
+        "en": "Explain the concepts of inbound tourism, outbound tourism, and domestic tourism."
+      },
+      "a": {
+        "ko": "① 인바운드 관광(Inbound Tourism, 방한 관광): 외국인이 한국에 방문하는 관광. 외화 획득 효과. ② 아웃바운드 관광(Outbound Tourism, 해외 관광): 한국인이 해외로 나가는 관광. 외화 유출. ③ 국내 관광(Domestic Tourism): 내국인이 자국 내에서 여행하는 관광. 국내 경제 순환 기여. 관광통역안내사는 주로 인바운드 관광에 종사합니다.",
+        "en": "① Inbound Tourism: Foreign visitors traveling to Korea. Earns foreign exchange for the country. ② Outbound Tourism: Korean residents traveling abroad. Results in foreign exchange outflow. ③ Domestic Tourism: Koreans traveling within Korea. Contributes to domestic economic circulation. Tourism interpreter-guides primarily work in inbound tourism."
+      },
+      "tags": ["인바운드", "아웃바운드", "국내관광", "inbound", "outbound", "domestic tourism"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "term-003",
+      "q": {
+        "ko": "관광의 긍정적 효과와 부정적 효과를 설명하시오.",
+        "en": "Explain the positive and negative effects of tourism."
+      },
+      "a": {
+        "ko": "긍정적 효과: ① 경제적: 외화 획득, 고용 창출, 지역 경제 활성화 ② 문화적: 국가 이미지 제고, 문화 교류 ③ 사회적: 지역 사회 발전. 부정적 효과: ① 환경적: 자연 훼손, 쓰레기 증가, 탄소 배출 ② 문화적: 전통 문화 상품화, 문화 정체성 훼손 ③ 경제적: 물가 상승, 부의 불평등 ④ 사회적: 관광객과 지역 주민 갈등(투어리스티피케이션, 오버 투어리즘).",
+        "en": "Positive effects: ① Economic: earning foreign exchange, job creation, regional economic revitalization ② Cultural: national image enhancement, cultural exchange ③ Social: community development. Negative effects: ① Environmental: natural degradation, waste increase, carbon emissions ② Cultural: commodification of traditions, erosion of cultural identity ③ Economic: inflation, unequal wealth distribution ④ Social: conflicts between tourists and residents (touristification, over-tourism)."
+      },
+      "tags": ["관광효과", "오버투어리즘", "환경", "tourism effects", "overtourism", "sustainability"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "term-004",
+      "q": {
+        "ko": "지속가능한 관광(Sustainable Tourism)의 개념과 실천 방안을 설명하시오.",
+        "en": "Explain the concept of sustainable tourism and how to practice it."
+      },
+      "a": {
+        "ko": "지속가능한 관광은 현재 세대의 관광 수요를 충족시키면서 미래 세대의 관광 가능성을 해치지 않는 관광 형태입니다(UNWTO 정의). 실천 방안: ① 환경 보호: 탄소 발자국 최소화, 자연 자원 보존 ② 지역 경제 기여: 지역 산물·서비스 이용 ③ 문화 존중: 현지 문화·전통 보존 ④ 책임 있는 관광객 행동 교육 ⑤ 생태관광(에코투어리즘), 공정관광 실천.",
+        "en": "Sustainable tourism (UNWTO definition) meets the needs of current tourists without compromising the ability of future generations to enjoy tourism. Practice: ① Environmental protection: minimizing carbon footprint, conserving natural resources ② Supporting local economies: using local products and services ③ Cultural respect: preserving local culture and traditions ④ Educating tourists to behave responsibly ⑤ Promoting ecotourism and fair trade tourism practices."
+      },
+      "tags": ["지속가능관광", "에코투어리즘", "UNWTO", "sustainable tourism", "ecotourism"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "term-005",
+      "q": {
+        "ko": "한류(Korean Wave)의 개념과 관광 산업에 미치는 영향을 설명하시오.",
+        "en": "Explain the Korean Wave (Hallyu) and its impact on the tourism industry."
+      },
+      "a": {
+        "ko": "한류(Korean Wave, Hallyu)는 1990년대 후반부터 시작된 한국 문화(드라마, K-POP, 영화, 음식, 패션 등)의 세계적 확산 현상입니다. 관광 영향: ① 드라마·K-POP 촬영지 방문 관광 증가(팬 투어리즘) ② 한국 음식·미용(K-Beauty)·패션 체험 관광 ③ BTS, 블랙핑크 등 아이돌 관련 투어 ④ 방탄소년단 효과로 명소 인지도 상승(예: 경복궁 앞) ⑤ 넷플릭스 오징어게임, 기생충 등 영상콘텐츠 기반 관광지 부각.",
+        "en": "The Korean Wave (Hallyu) is the global spread of Korean culture — dramas, K-POP, films, food, fashion — that began in the late 1990s. Tourism impact: ① Increased visits to drama/K-POP filming locations (fan tourism) ② Cultural experience tourism around Korean food, K-Beauty, and K-fashion ③ Idol-related tours (BTS, BLACKPINK, etc.) ④ BTS effect on landmark recognition (e.g., in front of Gyeongbokgung) ⑤ Tourism spotlights driven by global streaming content (Squid Game, Parasite, etc.)."
+      },
+      "tags": ["한류", "케이팝", "K-POP", "팬투어리즘", "Korean Wave", "Hallyu", "fan tourism"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "term-006",
+      "q": {
+        "ko": "여행 수지(Travel Balance of Payments)의 개념과 한국의 현황을 설명하시오.",
+        "en": "Explain the concept of travel balance of payments and Korea's current situation."
+      },
+      "a": {
+        "ko": "여행 수지는 외국인이 자국에서 지출한 금액(수입)에서 내국인이 해외에서 지출한 금액(지출)을 뺀 차이입니다. 한국의 현황: 코로나19 이전부터 여행 수지 적자 — 한국인의 해외여행 지출이 방한 외국인 지출보다 많기 때문. 정부 정책: 인바운드 관광 활성화를 통해 여행 수지 개선 노력(한국관광공사 마케팅 강화, 비자 간소화, K-콘텐츠 연계 관광 개발).",
+        "en": "Travel balance of payments is the difference between receipts from foreign visitors spending domestically (credits) and expenditures by domestic residents traveling abroad (debits). Korea's situation: Korea has run a travel payments deficit even before COVID-19, as Koreans spend more abroad than foreign tourists spend in Korea. Government policy: efforts to improve the balance by boosting inbound tourism — through KTO marketing, visa simplification, and K-content tourism development."
+      },
+      "tags": ["여행수지", "인바운드", "관광수지", "travel balance", "tourism deficit", "inbound"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "term-007",
+      "q": {
+        "ko": "의료관광, 녹색관광, 문화관광의 개념을 설명하시오.",
+        "en": "Explain the concepts of medical tourism, green tourism, and cultural tourism."
+      },
+      "a": {
+        "ko": "① 의료관광(Medical Tourism): 치료, 수술, 건강검진 등 의료 서비스를 목적으로 외국을 방문하는 관광 — 한국은 성형·암치료 분야 강점. ② 녹색관광(Green Tourism): 농촌·자연 환경에서 생태·농업 체험을 하는 친환경 관광 — 농촌체험마을 등. ③ 문화관광(Cultural Tourism): 문화유산, 예술, 축제, 생활양식 등 문화적 동기에 의한 관광 — 유네스코 유산 방문, 한류관광 포함.",
+        "en": "① Medical Tourism: Traveling abroad specifically for medical services (treatment, surgery, health check-ups). Korea excels in plastic surgery and cancer treatment. ② Green Tourism: Eco-friendly tourism experiencing rural environments, nature, and agricultural activities — e.g., rural experience villages. ③ Cultural Tourism: Tourism motivated by cultural heritage, arts, festivals, and lifestyles — includes UNESCO heritage visits and Hallyu tourism."
+      },
+      "tags": ["의료관광", "녹색관광", "문화관광", "medical tourism", "green tourism", "cultural tourism"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "term-008",
+      "q": {
+        "ko": "관광 승수 효과(Tourism Multiplier Effect)를 설명하시오.",
+        "en": "Explain the tourism multiplier effect."
+      },
+      "a": {
+        "ko": "관광 승수 효과는 관광객의 지출이 지역 경제에 직·간접적으로 반복 순환하며 증폭되는 경제적 파급 효과입니다. 예시: 외국인 관광객이 호텔에 지불한 돈 → 호텔이 직원 급여·식재료 구매에 사용 → 직원이 소비·저축 → 다시 경제로 순환. 직접효과(숙박·음식·쇼핑), 간접효과(공급업체 매출 증가), 유발효과(소득 증가로 인한 소비 증가)로 구분됩니다.",
+        "en": "The tourism multiplier effect describes how tourist spending circulates through the local economy, generating additional economic benefits beyond the initial expenditure. Example: A foreign tourist pays for a hotel → the hotel pays wages and buys food → employees spend their income → money keeps circulating. It is categorized as direct effects (accommodation/food/shopping), indirect effects (growth in supplier revenues), and induced effects (increased spending from higher incomes)."
+      },
+      "tags": ["관광승수효과", "경제효과", "관광경제", "tourism multiplier", "economic impact", "tourism economics"],
+      "difficulty": "hard"
+    },
+    {
+      "id": "term-009",
+      "q": {
+        "ko": "오버 투어리즘(Over-Tourism)의 개념과 한국의 사례를 설명하시오.",
+        "en": "Explain the concept of over-tourism and give Korean examples."
+      },
+      "a": {
+        "ko": "오버 투어리즘은 특정 관광지에 관광객이 과도하게 몰려 지역 주민의 생활 불편, 환경 훼손, 관광지 훼손이 발생하는 현상입니다. 한국 사례: ① 북촌 한옥마을: 주민 생활 불편, 이른 아침 관광객 통제 ② 제주도: 쓰레기 문제, 교통 혼잡, 지역 주민 피로도 ③ 부산 감천문화마을: 주민 이주, 상업화. 해결 방안: 관광객 분산 정책, 입장 인원 제한, 비수기 관광 장려.",
+        "en": "Over-tourism occurs when excessive tourist numbers cause inconvenience for residents, environmental damage, and deterioration of tourist sites. Korean examples: ① Bukchon Hanok Village, Seoul: residents disrupted — early morning tourist restrictions enforced ② Jeju Island: waste problems, traffic congestion, resident fatigue ③ Gamcheon Cultural Village, Busan: resident displacement and over-commercialization. Solutions: tourist dispersal policies, visitor caps, encouraging off-season tourism."
+      },
+      "tags": ["오버투어리즘", "북촌", "제주도", "관광지훼손", "overtourism", "Bukchon", "Jeju", "over-tourism"],
+      "difficulty": "medium"
+    }
+  ]
+}

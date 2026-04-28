@@ -1,0 +1,149 @@
+{
+  "categoryId": "unesco",
+  "label": { "ko": "유네스코 세계유산", "en": "UNESCO World Heritage" },
+  "questions": [
+    {
+      "id": "une-001",
+      "q": {
+        "ko": "한국의 유네스코 세계문화유산 목록을 열거하시오.",
+        "en": "List Korea's UNESCO World Cultural Heritage Sites."
+      },
+      "a": {
+        "ko": "① 석굴암·불국사(1995) ② 해인사 장경판전(1995) ③ 종묘(1995) ④ 창덕궁(1997) ⑤ 수원 화성(1997) ⑥ 고창·화순·강화 고인돌(2000) ⑦ 경주 역사유적지구(2000) ⑧ 조선왕릉(2009) ⑨ 한국의 역사 마을: 하회·양동(2010) ⑩ 남한산성(2014) ⑪ 백제역사유적지구(2015) ⑫ 산사, 한국의 산지 승원(2018) ⑬ 한국의 서원(2019) ⑭ 가야 고분군(2023)",
+        "en": "① Seokguram Grotto & Bulguksa Temple (1995) ② Haeinsa Temple – Janggyeong Panjeon (1995) ③ Jongmyo Shrine (1995) ④ Changdeokgung Palace (1997) ⑤ Hwaseong Fortress, Suwon (1997) ⑥ Dolmen Sites – Gochang, Hwasun, Ganghwa (2000) ⑦ Gyeongju Historic Areas (2000) ⑧ Royal Tombs of the Joseon Dynasty (2009) ⑨ Historic Villages: Hahoe & Yangdong (2010) ⑩ Namhansanseong (2014) ⑪ Baekje Historic Areas (2015) ⑫ Sansa – Korean Buddhist Mountain Monasteries (2018) ⑬ Seowon – Korean Neo-Confucian Academies (2019) ⑭ Gaya Tumuli (2023)"
+      },
+      "tags": ["유네스코", "세계문화유산", "UNESCO", "World Heritage", "Korea"],
+      "difficulty": "hard"
+    },
+    {
+      "id": "une-002",
+      "q": {
+        "ko": "석굴암이 유네스코 세계문화유산으로 등재된 이유를 설명하시오.",
+        "en": "Explain why Seokguram Grotto was inscribed as a UNESCO World Heritage Site."
+      },
+      "a": {
+        "ko": "석굴암은 통일신라시대(8세기) 김대성이 불국사와 함께 창건한 인공 석굴 사원입니다. 화강암 360여 개를 돔 형태로 쌓아 올린 정교한 건축 기술과, 내부 본존불(석가모니)의 뛰어난 조각 예술로 높이 평가됩니다. 수학적 비례와 자연 환기 시스템이 내재된 과학성도 인정받습니다.",
+        "en": "Seokguram is an artificial granite grotto temple built in the 8th century (Unified Silla period) by Kim Daeseong alongside Bulguksa Temple. It is celebrated for its sophisticated masonry technique — over 360 granite blocks assembled without mortar into a perfect dome — and for the exquisite sculpture of the central Buddha (Sakyamuni). Its mathematical proportions and natural ventilation system also demonstrate remarkable scientific understanding."
+      },
+      "tags": ["석굴암", "불국사", "통일신라", "유네스코", "Seokguram", "Bulguksa", "UNESCO"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "une-003",
+      "q": {
+        "ko": "창덕궁이 유네스코 세계유산에 등재된 배경과 특징을 설명하시오.",
+        "en": "Explain the background and characteristics that led to Changdeokgung's UNESCO inscription."
+      },
+      "a": {
+        "ko": "창덕궁은 1405년 조선 3대 태종이 경복궁의 이궁으로 건립하였습니다. 1997년 유네스코 세계유산 등재 이유: ① 자연 지형에 맞춰 건물을 배치한 한국 고유의 궁궐 건축 미학 ② 후원(비원): 한국 최대의 궁궐 정원으로 연못, 정자, 고목이 어우러진 자연 친화적 공간 ③ 조선 역대 왕들이 가장 오래 거주한 궁궐.",
+        "en": "Changdeokgung was built in 1405 by King Taejong as a secondary palace to Gyeongbokgung. It was inscribed on the UNESCO World Heritage List in 1997 for: ① Its uniquely Korean palace architecture that follows the natural terrain rather than imposing a rigid grid ② Huwon (Secret Garden): Korea's largest palace garden, blending ponds, pavilions, and ancient trees in harmony with nature ③ The fact that it served as the primary royal residence for the longest period among Joseon palaces."
+      },
+      "tags": ["창덕궁", "후원", "비원", "유네스코", "조선", "Changdeokgung", "UNESCO", "Secret Garden"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "une-004",
+      "q": {
+        "ko": "수원 화성의 역사적 배경과 건축적 특징을 설명하시오.",
+        "en": "Describe the historical background and architectural features of Hwaseong Fortress in Suwon."
+      },
+      "a": {
+        "ko": "화성은 조선 22대 정조가 아버지 사도세자의 능을 수원으로 옮기고 1794~1796년에 정약용의 설계로 축성한 성곽입니다. 특징: ① 실학 사상을 바탕으로 거중기·녹로 등 신기계 사용 ② 군사·행정·상업 기능을 겸한 계획도시 ③ 동양 전통 성제와 서양 군사 기술이 결합된 독창적 건축 ④ 공사 기록인 화성성역의궤가 잘 보존되어 복원에 활용됨.",
+        "en": "Hwaseong was built between 1794–1796 by King Jeongjo, designed by Jeong Yak-yong (Dasan), to house the relocated tomb of Crown Prince Sado (Jeongjo's father). Key features: ① Use of modern machinery (geodeunggi crane, nongno pulley) based on Silhak (practical learning) philosophy ② Planned city combining military, administrative, and commercial functions ③ Innovative blend of Eastern fortification traditions and Western military technology ④ The detailed construction diary (Hwaseong Seongyeok Uigwe) enabled precise modern restoration."
+      },
+      "tags": ["수원화성", "정조", "정약용", "유네스코", "Hwaseong", "UNESCO", "Jeongjo"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "une-005",
+      "q": {
+        "ko": "해인사 장경판전이 세계유산에 등재된 이유를 설명하시오.",
+        "en": "Explain why Haeinsa's Janggyeong Panjeon (Tripitaka Koreana repository) was inscribed as a World Heritage Site."
+      },
+      "a": {
+        "ko": "해인사 장경판전은 13세기에 제작된 팔만대장경(고려대장경)을 보관하는 목판 보관 창고입니다. 유네스코 등재 이유: ① 팔만대장경(81,258판)은 현존하는 가장 완전한 불교 경전 목판 ② 750년 이상 판목이 완벽히 보존된 자연 통풍·습도 조절 건축 시스템 ③ 건물 외벽 창살의 크기와 방향, 흙의 구성 등이 과학적으로 설계됨.",
+        "en": "Janggyeong Panjeon is the 13th-century repository at Haeinsa Temple housing the Tripitaka Koreana — the world's most complete collection of Buddhist scriptures (81,258 woodblocks). Inscribed because: ① The Tripitaka Koreana is the most comprehensive and accurate surviving set of Buddhist canonical scriptures in woodblock form ② The repository has preserved the blocks perfectly for over 750 years through a naturally designed ventilation and humidity-control system ③ The size and orientation of window lattices and the composition of earthen floors were scientifically engineered."
+      },
+      "tags": ["해인사", "팔만대장경", "장경판전", "유네스코", "Haeinsa", "Tripitaka Koreana", "UNESCO"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "une-006",
+      "q": {
+        "ko": "한국의 유네스코 무형문화유산을 최소 5가지 이상 열거하시오.",
+        "en": "List at least five of Korea's UNESCO Intangible Cultural Heritage elements."
+      },
+      "a": {
+        "ko": "① 종묘제례악(2001) ② 판소리(2003) ③ 강릉단오제(2005) ④ 강강술래(2009) ⑤ 남사당놀이(2009) ⑥ 영산재(2009) ⑦ 제주 칠머리당 영등굿(2009) ⑧ 처용무(2009) ⑨ 가곡(2010) ⑩ 대목장(2010) ⑪ 매사냥(2010) ⑫ 줄타기(2011) ⑬ 택견(2011) ⑭ 한산 모시짜기(2011) ⑮ 아리랑(2012) ⑯ 김장 문화(2013) ⑰ 농악(2014) ⑱ 줄다리기(2015) ⑲ 제주 해녀문화(2016) ⑳ 씨름(2018)",
+        "en": "① Jongmyo Jerye-ak – royal ancestral music (2001) ② Pansori – epic chant (2003) ③ Gangneung Danoje Festival (2005) ④ Ganggangsullae – circle dance (2009) ⑤ Namsadang – male performance troupe (2009) ⑥ Yeongsan-jae – Buddhist ceremony (2009) ⑦ Jeju Chilmeoridang Yeongdeunggut (2009) ⑧ Cheoyongmu – mask dance (2009) ⑨ Gagok – lyric song cycle (2010) ⑩ Daemokjang – traditional wooden architecture (2010) ⑪ Falconry (2010) ⑫ Jultagi – tightrope walking (2011) ⑬ Taekkyeon (2011) ⑭ Hansan Mosi – weaving (2011) ⑮ Arirang (2012) ⑯ Kimjang (2013) ⑰ Nongak – farmers' music (2014) ⑱ Tugging rituals (2015) ⑲ Jeju Haenyeo diving culture (2016) ⑳ Ssireum – wrestling (2018)"
+      },
+      "tags": ["유네스코", "무형문화유산", "아리랑", "판소리", "김장", "UNESCO", "intangible heritage"],
+      "difficulty": "hard"
+    },
+    {
+      "id": "une-007",
+      "q": {
+        "ko": "경주 역사유적지구의 5개 구역을 설명하시오.",
+        "en": "Describe the five zones of the Gyeongju Historic Areas."
+      },
+      "a": {
+        "ko": "경주 역사유적지구(2000년 유네스코 등재)는 신라(기원전 57~935) 천년 왕도의 유산으로 5개 구역으로 구성됩니다: ① 남산지구: 불교 유산(마애불, 석탑) ② 월성지구: 신라 왕궁터, 첨성대(동아시아 최고 천문대), 계림 ③ 대릉원지구: 신라 고분군(천마총 등) ④ 황룡사지구: 황룡사 터와 분황사 ⑤ 산성지구: 명활산성",
+        "en": "The Gyeongju Historic Areas (UNESCO 2000) preserve the heritage of the Silla kingdom's thousand-year capital (57 BC–AD 935) in five zones: ① Mt. Namsan Belt: Buddhist heritage (rock carvings, stone pagodas) ② Wolseong Belt: Silla palace ruins, Cheomseongdae observatory (oldest in East Asia), Gyerim forest ③ Daereungwon Belt: royal tumuli (including Cheonmachong tomb) ④ Hwangnyongsa Belt: ruins of Hwangnyongsa and Bunhwangsa temples ⑤ Sanseong Belt: Myeonghwalsan fortress"
+      },
+      "tags": ["경주", "신라", "유네스코", "첨성대", "Gyeongju", "Silla", "UNESCO", "Cheomseongdae"],
+      "difficulty": "hard"
+    },
+    {
+      "id": "une-008",
+      "q": {
+        "ko": "제주 해녀 문화가 유네스코 무형문화유산에 등재된 이유를 설명하시오.",
+        "en": "Explain why the Jeju Haenyeo diving culture was inscribed on UNESCO's Intangible Cultural Heritage list."
+      },
+      "a": {
+        "ko": "제주 해녀(海女)는 잠수 장비 없이 맨몸으로 바다에 들어가 해산물을 채취하는 여성 잠수부입니다. 2016년 유네스코 등재 이유: ① 수백 년간 이어온 독특한 해녀 공동체 문화와 구전 전통 ② 환경 친화적 지속가능한 어업 방식 ③ 여성 중심의 독립적인 경제 활동 구조 ④ 물질 노래, 불턱(공동 탈의 공간) 등 고유한 해녀 문화 요소.",
+        "en": "Jeju haenyeo are female breath-hold divers who harvest seafood from the sea without scuba equipment. Inscribed in 2016 for: ① A unique centuries-old community culture with oral traditions and knowledge passed between generations ② Environmentally sustainable fishing practices that avoid overharvesting ③ An independent, women-centered economic structure ④ Unique cultural elements including haenyeo work songs and 'bulteok' (communal resting and changing spaces)."
+      },
+      "tags": ["해녀", "제주", "유네스코", "무형문화유산", "Haenyeo", "Jeju", "UNESCO"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "une-009",
+      "q": {
+        "ko": "아리랑이 유네스코 무형문화유산에 등재된 배경과 의의를 설명하시오.",
+        "en": "Explain the context and significance of Arirang's inscription on UNESCO's Intangible Cultural Heritage list."
+      },
+      "a": {
+        "ko": "아리랑은 한국의 전통 민요로 '아리랑, 아리랑, 아라리요'라는 후렴구가 특징입니다. 2012년 유네스코 인류무형문화유산 등재. 의의: ① 지역마다 다른 수백 가지 버전이 존재하는 개방적 문화 ② 일제강점기 민족 정서를 담은 독립의 상징 ③ 한국인의 정(情), 한(恨) 등 민족 정서를 표현 ④ 비전문인도 쉽게 참여하는 살아있는 무형유산.",
+        "en": "Arirang is a traditional Korean folk song characterized by the refrain 'Arirang, arirang, arariyo.' Inscribed on UNESCO's list in 2012. Significance: ① Hundreds of regional variants exist — an open, living cultural form ② A symbol of national resistance and identity during Japanese colonial rule ③ Expresses quintessential Korean emotions: jeong (warmth/affection) and han (han — collective sorrow and resilience) ④ A truly participatory living heritage accessible to non-specialists."
+      },
+      "tags": ["아리랑", "민요", "유네스코", "무형문화유산", "Arirang", "folk song", "UNESCO"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "une-010",
+      "q": {
+        "ko": "2023년 가야 고분군이 유네스코 세계유산으로 등재된 의의를 설명하시오.",
+        "en": "Explain the significance of the 2023 UNESCO inscription of the Gaya Tumuli."
+      },
+      "a": {
+        "ko": "가야 고분군은 1~6세기 가야 연맹(경남·경북·전북 지역)의 고분 7곳이 하나의 연속유산으로 등재되었습니다(2023). 의의: ① 삼국(고구려·백제·신라) 시대에 독자적 문명을 유지한 가야 연맹의 국제적 인정 ② 고대 한반도의 다양한 국가 체제를 보여주는 역사적 가치 ③ 출토 철기·토기 등이 가야의 높은 문화 수준을 증명.",
+        "en": "The Gaya Tumuli — seven funerary mound clusters from the Gaya Confederacy (1st–6th centuries CE, located in South Gyeongsang, North Gyeongsang, and North Jeolla provinces) — were inscribed as a serial World Heritage Site in 2023. Significance: ① International recognition of the Gaya Confederacy as an independent civilization alongside the Three Kingdoms (Goguryeo, Baekje, Silla) ② Evidence of diverse ancient political systems on the Korean peninsula ③ Excavated iron artifacts and pottery demonstrate Gaya's advanced cultural level."
+      },
+      "tags": ["가야고분군", "가야", "유네스코", "2023", "Gaya Tumuli", "UNESCO", "World Heritage"],
+      "difficulty": "hard"
+    },
+    {
+      "id": "une-011",
+      "q": {
+        "ko": "종묘와 종묘제례악에 대해 설명하시오.",
+        "en": "Describe Jongmyo Shrine and the Jongmyo Jerye-ak (Royal Ancestral Rites Music)."
+      },
+      "a": {
+        "ko": "종묘는 조선 역대 왕과 왕비의 신위(위패)를 모신 유교식 왕실 사당으로 1395년 건립되었습니다(유네스코 문화유산 1995). 종묘제례악은 종묘에서 거행되는 제례 의식에 사용되는 음악과 춤으로, 15세기 세종·세조 때 정립되어 현재까지 전승됩니다(유네스코 무형문화유산 2001). 특징으로는 기악, 노래, 일무(춤)가 결합된 종합 예술입니다.",
+        "en": "Jongmyo is the Confucian royal ancestral shrine housing the spirit tablets of Joseon kings and queens, built in 1395 (UNESCO Cultural Heritage 1995). Jongmyo Jerye-ak is the music and dance performed during the ancestral rites — formalized in the 15th century under Kings Sejong and Sejo, and still practiced today (UNESCO Intangible Heritage 2001). It is a total art form combining instrumental music, court songs, and ilmu (row dancing)."
+      },
+      "tags": ["종묘", "종묘제례악", "유네스코", "조선", "Jongmyo", "UNESCO", "ancestral rites"],
+      "difficulty": "medium"
+    }
+  ]
+}

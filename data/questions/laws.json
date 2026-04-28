@@ -1,0 +1,110 @@
+{
+  "categoryId": "laws",
+  "label": { "ko": "관광 법규/정책", "en": "Tourism Laws & Policy" },
+  "questions": [
+    {
+      "id": "law-001",
+      "q": {
+        "ko": "관광통역안내사의 법적 자격과 주요 업무를 설명하시오.",
+        "en": "Explain the legal qualifications and main duties of a Licensed Tourism Interpreter-Guide."
+      },
+      "a": {
+        "ko": "관광통역안내사는 관광진흥법에 근거하여 문화체육관광부 장관이 인정하는 국가자격입니다. 시험: 1차 필기(한국사, 관광자원해설, 관광법규, 관광학개론) + 2차 면접. 주요 업무: ① 외국인 관광객 대상 관광 안내 및 통역 ② 여행 일정 관리 ③ 한국 문화·역사 해설 ④ 관광객 편의 제공 및 불편 사항 처리. 활동 시 등록증을 패용해야 합니다.",
+        "en": "A Licensed Tourism Interpreter-Guide is a national qualification certified by the Minister of Culture, Sports and Tourism under the Tourism Promotion Act. Exam: Part 1 written (Korean history, tourism resource commentary, tourism law, introduction to tourism) + Part 2 oral interview. Main duties: ① Guiding and interpreting for foreign tourists ② Managing itineraries ③ Explaining Korean culture and history ④ Handling tourist inquiries and complaints. Guides must wear their registration badge while working."
+      },
+      "tags": ["관광통역안내사", "관광진흥법", "자격증", "Tourism Interpreter Guide", "qualification", "Tourism Promotion Act"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "law-002",
+      "q": {
+        "ko": "관광진흥법의 목적과 주요 내용을 설명하시오.",
+        "en": "Explain the purpose and key contents of the Tourism Promotion Act."
+      },
+      "a": {
+        "ko": "관광진흥법(1987년 제정)의 목적: 관광 여건을 조성하고 관광 자원을 개발하여 관광산업을 진흥함으로써 국가경제 발전에 이바지하는 것. 주요 내용: ① 관광사업 등록·허가 (여행업, 숙박업, 카지노업 등) ② 관광 종사자 자격 (관광통역안내사, 호텔관리사 등) ③ 관광지·관광단지 지정 및 개발 ④ 관광특구 지정 ⑤ 한국관광공사 설립 근거.",
+        "en": "The Tourism Promotion Act (enacted 1987) aims to create conditions for tourism, develop tourism resources, and promote the tourism industry to contribute to national economic development. Key contents: ① Registration/licensing of tourism businesses (travel agencies, accommodation, casinos, etc.) ② Qualifications for tourism workers (interpreter-guides, hotel managers, etc.) ③ Designation and development of tourist sites and complexes ④ Designation of special tourism zones ⑤ Legal basis for the Korea Tourism Organization (KTO)."
+      },
+      "tags": ["관광진흥법", "한국관광공사", "관광특구", "Tourism Promotion Act", "KTO"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "law-003",
+      "q": {
+        "ko": "관광특구(Tourism Special Zone)의 개념과 국내 대표 관광특구를 설명하시오.",
+        "en": "Explain the concept of Tourism Special Zones and give examples of major Korean tourism special zones."
+      },
+      "a": {
+        "ko": "관광특구는 외국인 관광객 유치와 관광 진흥을 위해 지정된 특별 구역으로, 규제 완화와 편의시설 지원이 제공됩니다. 대표 관광특구: ① 서울: 명동·남대문·북창(쇼핑), 이태원(외국인 문화), 종로·청계(역사문화), 동대문(패션), 잠실(테마파크·스포츠) ② 부산: 해운대, 용두산·자갈치 ③ 제주도 전체 ④ 경주시 전체 ⑤ 설악산(강원) ⑥ 평창(강원) 등.",
+        "en": "Tourism Special Zones are designated areas aimed at attracting foreign tourists and promoting tourism, featuring regulatory relaxation and improved amenities. Major examples: ① Seoul: Myeongdong/Namdaemun/Bukchang (shopping), Itaewon (multicultural), Jongno/Cheonggyecheon (history), Dongdaemun (fashion), Jamsil (theme park/sports) ② Busan: Haeundae; Yongdusan/Jagalchi ③ Entire Jeju Island ④ Entire Gyeongju city ⑤ Seoraksan (Gangwon) ⑥ Pyeongchang (Gangwon)."
+      },
+      "tags": ["관광특구", "명동", "이태원", "Tourism Special Zone", "Myeongdong", "Itaewon"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "law-004",
+      "q": {
+        "ko": "한국관광공사(KTO)의 역할과 주요 사업을 설명하시오.",
+        "en": "Describe the role and key activities of the Korea Tourism Organization (KTO)."
+      },
+      "a": {
+        "ko": "한국관광공사(Korea Tourism Organization, KTO)는 관광진흥법에 의거하여 1962년 설립된 문화체육관광부 산하 준정부기관입니다. 주요 역할: ① 해외 한국 관광 홍보 마케팅(Visit Korea) ② 국내 관광 진흥 및 외국인 편의 증진 ③ 관광 통계 및 조사 연구 ④ 관광 인재 양성 ⑤ 의료관광, 한류관광, 테마관광 육성 ⑥ 외국인 관광객 대상 관광안내전화(1330) 운영.",
+        "en": "Korea Tourism Organization (KTO) is a quasi-governmental agency under the Ministry of Culture, Sports and Tourism, established in 1962 under the Tourism Promotion Act. Key roles: ① Overseas marketing and promotion of Korea tourism (Visit Korea campaigns) ② Promoting domestic tourism and improving conveniences for foreign visitors ③ Tourism statistics and research ④ Training tourism professionals ⑤ Nurturing medical tourism, Hallyu (Korean Wave) tourism, and themed tourism ⑥ Operating the 1330 Tourist Helpline for foreign visitors."
+      },
+      "tags": ["한국관광공사", "KTO", "관광홍보", "Korea Tourism Organization", "Visit Korea"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "law-005",
+      "q": {
+        "ko": "무자격 관광안내의 문제점과 관련 규정을 설명하시오.",
+        "en": "Explain the problems of unlicensed tour guiding and related regulations."
+      },
+      "a": {
+        "ko": "관광진흥법 제38조에 따라 관광통역안내사 자격증 없이 외국인 관광객을 대상으로 유상 안내 행위를 하면 관광진흥법 위반으로 100만 원 이하의 과태료가 부과됩니다. 문제점: ① 잘못된 역사·문화 정보 전달 ② 쇼핑 강요, 금품 수수 등 부당 행위 가능성 ③ 국가 이미지 손상 ④ 관광객 안전 위협. 외국인 관광객 보호와 건전한 관광 문화 조성을 위해 자격증 제도를 엄격히 운영합니다.",
+        "en": "Under Article 38 of the Tourism Promotion Act, providing paid guiding services for foreign tourists without a licensed interpreter-guide certificate is an offense subject to a fine of up to 1 million won. Problems of unlicensed guiding: ① Provision of inaccurate historical/cultural information ② Risk of forced shopping, bribery, and other improper conduct ③ Damage to Korea's national image ④ Risk to tourist safety. The licensing system is strictly enforced to protect foreign tourists and maintain a healthy tourism culture."
+      },
+      "tags": ["무자격안내", "관광진흥법", "과태료", "unlicensed guiding", "Tourism Promotion Act", "fine"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "law-006",
+      "q": {
+        "ko": "국외여행인솔자와 관광통역안내사의 차이를 설명하시오.",
+        "en": "Explain the difference between a Tour Escort (for outbound tours) and a Tourism Interpreter-Guide (for inbound/domestic tours)."
+      },
+      "a": {
+        "ko": "관광통역안내사: 외국인 관광객을 대상으로 국내에서 통역·안내 서비스를 제공하는 국가자격. 국외여행인솔자: 내국인 단체관광객이 해외여행 시 동행하며 여행을 인솔하는 역할(자격: 관련 자격증 또는 경력 요건 필요). 공통점: 관광진흥법 규율, 여행사 소속 또는 프리랜서. 차이점: 안내 대상(외국인 vs 내국인), 활동 지역(국내 vs 국외).",
+        "en": "Tourism Interpreter-Guide: A national qualification holder who provides interpreting and guiding services in Korea for foreign visitors. Tour Escort (Gukoe Yeohaeng Insolja): Accompanies Korean group tourists on overseas trips as a trip leader (requires a relevant certificate or work experience). Similarities: Both regulated by the Tourism Promotion Act, work for agencies or as freelancers. Key differences: Target audience (foreigners vs. Koreans) and area of operation (domestic Korea vs. abroad)."
+      },
+      "tags": ["관광통역안내사", "국외여행인솔자", "Tourism Interpreter Guide", "tour escort", "difference"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "law-007",
+      "q": {
+        "ko": "한국의 의료관광 제도와 현황을 설명하시오.",
+        "en": "Explain Korea's medical tourism system and current status."
+      },
+      "a": {
+        "ko": "한국 의료관광은 2009년 의료법 개정으로 외국인 환자 유치가 합법화되면서 급성장하였습니다. 특징: ① 뛰어난 의료 기술 — 성형외과, 피부과, 암 치료, 치과 등 세계적 수준 ② 상대적으로 낮은 비용 ③ 의료관광코디네이터 국가자격 제도 운영 ④ 한국관광공사 및 보건복지부 공동 추진. 주요 방문 국가: 중국, 미국, 러시아, 일본, 동남아시아. 서울, 부산, 대구가 주요 의료관광 도시.",
+        "en": "Korea's medical tourism industry grew rapidly after the 2009 amendment to the Medical Services Act, which legalized hospitals attracting foreign patients. Key features: ① World-class medical expertise in plastic surgery, dermatology, cancer treatment, and dentistry ② Relatively lower costs compared to Western countries ③ National qualification system for Medical Tourism Coordinators ④ Jointly promoted by KTO and Ministry of Health and Welfare. Top visitor nationalities: China, USA, Russia, Japan, Southeast Asia. Key cities: Seoul, Busan, Daegu."
+      },
+      "tags": ["의료관광", "의료법", "성형관광", "medical tourism", "Korea", "plastic surgery"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "law-008",
+      "q": {
+        "ko": "관광 불편신고 처리 절차와 관련 기관을 설명하시오.",
+        "en": "Explain the complaint handling procedures and relevant organizations for tourism grievances."
+      },
+      "a": {
+        "ko": "외국인 관광객 불편신고 채널: ① 관광불편신고센터(1330): 한국관광공사 운영, 24시간 다국어(영어, 일본어, 중국어, 러시아어 등) 지원 ② 한국소비자원: 관광 관련 소비자 피해 구제 ③ 지방자치단체 관광과. 처리 절차: 신고 접수 → 해당 업체/관계기관 통보 → 조사·중재 → 결과 통보. 관광지에서 사기, 강매, 부당요금 등의 피해 발생 시 즉시 신고.",
+        "en": "Complaint channels for foreign tourists: ① Tourist Complaint Center (1330): Operated by KTO, available 24 hours in multiple languages (English, Japanese, Chinese, Russian, etc.) ② Korea Consumer Agency: Consumer damage relief related to tourism ③ Local government tourism departments. Process: Complaint received → relevant business/agency notified → investigation/mediation → result communicated. Tourists should report immediately if they experience fraud, forced purchases, or unfair charges at tourist sites."
+      },
+      "tags": ["관광불편신고", "1330", "한국관광공사", "tourist complaint", "KTO", "helpline"],
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "history",
+    "icon": "🏯",
+    "label": { "ko": "한국 역사/문화", "en": "Korean History & Culture" },
+    "description": {
+      "ko": "조선시대, 삼국시대, 근현대사, 전통문화",
+      "en": "Joseon, Three Kingdoms, modern history, traditional culture"
+    },
+    "file": "data/questions/history.json"
+  },
+  {
+    "id": "unesco",
+    "icon": "🏛️",
+    "label": { "ko": "유네스코 세계유산", "en": "UNESCO World Heritage" },
+    "description": {
+      "ko": "한국의 세계문화유산, 자연유산, 무형문화재",
+      "en": "Korea's World Heritage Sites and Intangible Heritage"
+    },
+    "file": "data/questions/unesco.json"
+  },
+  {
+    "id": "destinations",
+    "icon": "📍",
+    "label": { "ko": "주요 관광지", "en": "Major Tourist Destinations" },
+    "description": {
+      "ko": "서울, 경주, 제주 등 대표 관광 명소",
+      "en": "Seoul, Gyeongju, Jeju and major attractions"
+    },
+    "file": "data/questions/destinations.json"
+  },
+  {
+    "id": "laws",
+    "icon": "📋",
+    "label": { "ko": "관광 법규/정책", "en": "Tourism Laws & Policy" },
+    "description": {
+      "ko": "관광진흥법, 관광통역안내사 자격, 관련 법령",
+      "en": "Tourism Promotion Act, guide certification, regulations"
+    },
+    "file": "data/questions/laws.json"
+  },
+  {
+    "id": "scenarios",
+    "icon": "🎭",
+    "label": { "ko": "실전 상황 대응", "en": "Practical Scenarios" },
+    "description": {
+      "ko": "분실물, 불만 처리, 응급 상황, 관광 안내",
+      "en": "Lost items, complaints, emergencies, guiding situations"
+    },
+    "file": "data/questions/scenarios.json"
+  },
+  {
+    "id": "terminology",
+    "icon": "📚",
+    "label": { "ko": "관광학 기본 용어", "en": "Tourism Terminology" },
+    "description": {
+      "ko": "관광의 개념, 유형, 관광산업 구조",
+      "en": "Tourism concepts, types, and industry structure"
+    },
+    "file": "data/questions/terminology.json"
+  }
+]

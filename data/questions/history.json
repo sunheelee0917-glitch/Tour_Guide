@@ -1,0 +1,175 @@
+{
+  "categoryId": "history",
+  "label": { "ko": "한국 역사/문화", "en": "Korean History & Culture" },
+  "questions": [
+    {
+      "id": "hist-001",
+      "q": {
+        "ko": "조선시대 과거제도의 목적과 운영 방식을 설명하시오.",
+        "en": "Explain the purpose and operation of the Joseon-era civil service examination system (Gwageo)."
+      },
+      "a": {
+        "ko": "과거제도는 유교적 소양을 갖춘 관리를 선발하기 위한 제도로, 문과·무과·잡과로 구분되었습니다. 3년마다 정기 시험(식년시)을 시행하였으며, 이론상 신분에 관계없이 응시할 수 있었으나 실제로는 양반 계층이 주로 응시하였습니다.",
+        "en": "The Gwageo was a state examination to select officials with Confucian learning. It was divided into civil (文科), military (武科), and technical (雜科) branches. The regular exam (Sigyeonsi) was held every three years. While theoretically open to all, in practice it was dominated by the Yangban (aristocratic) class."
+      },
+      "tags": ["조선", "과거제", "관료제", "Joseon", "civil examination"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "hist-002",
+      "q": {
+        "ko": "한국의 전통 가옥인 한옥의 특징을 3가지 이상 설명하시오.",
+        "en": "Describe at least three characteristics of Hanok, Korea's traditional house."
+      },
+      "a": {
+        "ko": "① 온돌(바닥 난방): 불을 피워 바닥을 데우는 전통 난방 시스템 ② 마루: 나무로 만든 통풍 공간으로 여름에 시원 ③ 처마: 지붕 끝이 곡선으로 빗물 차단 및 미적 효과 ④ 자연 재료: 목재, 황토, 돌 등 친환경 소재 사용 ⑤ 풍수지리에 따른 배산임수(뒤는 산, 앞은 물) 입지 원칙",
+        "en": "① Ondol (floor heating): underfloor heating system using flued heat ② Maru: a wooden-floored, ventilated space for summer comfort ③ Curved eaves (Choma): drain rain and add aesthetic beauty ④ Natural materials: wood, earth (hwangto), stone — eco-friendly construction ⑤ Feng shui siting: 배산임수 (mountain behind, water in front)"
+      },
+      "tags": ["한옥", "전통건축", "온돌", "Hanok", "architecture", "ondol"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "hist-003",
+      "q": {
+        "ko": "세종대왕의 주요 업적을 설명하시오.",
+        "en": "Describe the major achievements of King Sejong the Great."
+      },
+      "a": {
+        "ko": "세종대왕(재위 1418-1450)은 조선 제4대 왕으로, 주요 업적으로는 ① 훈민정음(한글) 창제(1443) — 백성이 쉽게 배울 수 있는 문자 ② 집현전 설치 — 학문 연구 기관 ③ 측우기, 해시계(앙부일구), 물시계(자격루) 등 과학 기기 발명 ④ 농사직설 편찬 — 농업 발전 ⑤ 4군 6진 개척 — 북방 영토 확장이 있습니다.",
+        "en": "King Sejong (r. 1418–1450), the 4th king of Joseon, is celebrated for: ① Creating Hunminjeongeum (Hangul, 1443) — a script for common people ② Establishing Jiphyeonjeon (Hall of Worthies) for scholarly research ③ Inventing scientific instruments: rain gauge (cheugugi), sundial (angbuilgu), water clock (jagyeongnu) ④ Compiling Nongsa-jikseol — a manual to advance agriculture ⑤ Expanding Korea's northern territory through the Four Forts and Six Posts campaign."
+      },
+      "tags": ["세종대왕", "훈민정음", "한글", "조선", "King Sejong", "Hangul"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "hist-004",
+      "q": {
+        "ko": "임진왜란(1592-1598)의 원인과 영향을 설명하시오.",
+        "en": "Explain the causes and consequences of the Imjin War (Japanese Invasion of Korea, 1592–1598)."
+      },
+      "a": {
+        "ko": "원인: 일본 도요토미 히데요시가 명나라 정복을 위한 길목으로 조선을 침략. 영향: ① 인구 감소와 국토 황폐화 ② 이순신 장군의 거북선 활약 ③ 의병 운동 확산 ④ 도자기 기술자 등 조선 장인 납치로 일본 도자기 문화 발전 ⑤ 조선 지배 체제 약화로 이후 인조반정의 배경이 됨.",
+        "en": "Cause: Toyotomi Hideyoshi invaded Joseon as a route to conquer Ming China. Consequences: ① Massive population loss and devastation of farmland ② Admiral Yi Sun-sin's turtle ships became legendary ③ Widespread righteous army (uibyeong) resistance ④ Abduction of Korean artisans (notably potters) who elevated Japanese ceramics culture ⑤ Weakening of Joseon's political stability, contributing to later coup (Injo Rebellion)."
+      },
+      "tags": ["임진왜란", "이순신", "거북선", "조선", "Imjin War", "Yi Sun-sin", "turtle ship"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "hist-005",
+      "q": {
+        "ko": "3·1 운동(1919)의 배경, 전개, 의의를 설명하시오.",
+        "en": "Explain the background, development, and significance of the March 1st Movement (1919)."
+      },
+      "a": {
+        "ko": "배경: 일제강점기(1910~1945) 무단통치에 대한 저항, 윌슨 미국 대통령의 민족자결주의 영향. 전개: 1919년 3월 1일 독립선언서 낭독 후 전국적 만세운동 확산. 의의: ① 대한민국 임시정부 수립(상해, 1919) ② 일제의 통치 방식이 무단통치에서 문화통치로 변화 ③ 국제사회에 독립 의지 표명.",
+        "en": "Background: Resistance to Japan's harsh military rule since annexation (1910), and influence of Wilson's self-determination principle. Development: On March 1, 1919, the Declaration of Independence was read in Seoul, sparking nationwide demonstrations. Significance: ① Led to the establishment of the Provisional Government of the Republic of Korea (Shanghai, 1919) ② Forced Japan to shift from military rule to a more lenient 'cultural policy' ③ Demonstrated Korea's will for independence to the international community."
+      },
+      "tags": ["3·1운동", "독립운동", "일제강점기", "March 1st Movement", "Korean independence"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "hist-006",
+      "q": {
+        "ko": "한국 전통 음식 김치의 역사와 문화적 의미를 설명하시오.",
+        "en": "Explain the history and cultural significance of Kimchi, Korea's traditional fermented dish."
+      },
+      "a": {
+        "ko": "김치는 채소를 소금, 고춧가루, 마늘 등으로 절여 발효시킨 음식으로, 삼국시대부터 채소 절임 형태가 존재했습니다. 고추는 임진왜란 이후(17세기) 전래되어 현재의 형태가 완성되었습니다. 문화적 의미: ① 겨울철 비타민 공급원 ② 공동체 문화인 '김장' — 이웃이 함께 담그는 문화 ③ 2013년 유네스코 인류무형문화유산 등재.",
+        "en": "Kimchi is fermented vegetables (typically napa cabbage) seasoned with salt, chili pepper, garlic, and ginger. Vegetable pickling dates to the Three Kingdoms period; chili peppers arrived post-Imjin War (17th century), giving kimchi its current form. Cultural significance: ① A vital winter vitamin source ② Kimjang (김장) — the communal kimchi-making tradition ③ Inscribed on UNESCO's Intangible Cultural Heritage list in 2013."
+      },
+      "tags": ["김치", "발효음식", "김장", "유네스코", "Kimchi", "kimjang", "UNESCO"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "hist-007",
+      "q": {
+        "ko": "조선 5대 궁궐을 나열하고 각각의 특징을 간략히 설명하시오.",
+        "en": "Name the five grand palaces of Joseon and briefly describe each."
+      },
+      "a": {
+        "ko": "① 경복궁: 조선 첫 번째 법궁, 1395년 창건, 근정전 포함 ② 창덕궁: 자연과 조화를 이룬 이궁, 후원(비원)으로 유명, 유네스코 세계유산 ③ 창경궁: 왕실 생활 공간, 일제강점기에 동물원으로 훼손됨 ④ 경희궁: 서궐이라 불린 이궁, 현재 일부만 복원 ⑤ 덕수궁: 고종이 거처한 궁, 석조전 등 근대 건축물 포함.",
+        "en": "① Gyeongbokgung: First and main palace, built 1395, includes Geunjeongjeon throne hall ② Changdeokgung: Auxiliary palace famed for its Secret Garden (Huwon), harmonized with nature — UNESCO World Heritage ③ Changgyeonggung: Royal living quarters, degraded to a zoo during Japanese rule ④ Gyeonghuigung: Western palace (西闕), partially restored today ⑤ Deoksugung: Residence of Emperor Gojong, features Western-style Seokjojeon building."
+      },
+      "tags": ["5대 궁궐", "경복궁", "창덕궁", "조선", "Joseon palaces", "Gyeongbokgung", "Changdeokgung"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "hist-008",
+      "q": {
+        "ko": "한국의 전통 명절인 설날과 추석의 의미와 풍속을 설명하시오.",
+        "en": "Explain the meaning and customs of Seollal (Lunar New Year) and Chuseok (Harvest Festival), Korea's two major traditional holidays."
+      },
+      "a": {
+        "ko": "설날(음력 1월 1일): 새해를 맞아 차례(제사)를 지내고, 세배(어른께 절)를 하며 세뱃돈을 받습니다. 떡국을 먹으며 한 살을 더 먹는다고 여깁니다. 추석(음력 8월 15일): 한 해 농사에 감사하는 추수 감사절입니다. 조상께 차례를 지내고, 성묘(벌초)를 합니다. 송편을 빚어 먹고 강강술래 등 전통 놀이를 즐깁니다.",
+        "en": "Seollal (1st day of lunar calendar): Families perform ancestral rites (charye), offer deep bows (sebae) to elders, and receive pocket money (sebaetdon). Eating tteokguk (rice cake soup) symbolizes gaining a year in age. Chuseok (15th day of 8th lunar month): A harvest thanksgiving. Families perform ancestral rites, visit graves (seongmyo), make and eat songpyeon (half-moon rice cakes), and enjoy folk games like ganggangsullae (circle dance)."
+      },
+      "tags": ["설날", "추석", "명절", "차례", "Seollal", "Chuseok", "Korean holidays"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "hist-009",
+      "q": {
+        "ko": "고려청자의 특징과 역사적 의의를 설명하시오.",
+        "en": "Describe the characteristics and historical significance of Goryeo celadon (Cheongja)."
+      },
+      "a": {
+        "ko": "고려청자는 고려시대(918-1392) 제작된 청록빛 도자기로, 특징으로는 ① 비색(翡色): 비취색의 독특한 푸른빛 유약 ② 상감기법: 문양을 파내고 백토/흑토를 채워 넣는 독자적 기법 ③ 자연 문양: 학, 구름, 연꽃 등 문양이 많음. 12세기에 절정기를 맞았으며 중국과는 차별된 독자적 미학을 보여줍니다.",
+        "en": "Goryeo celadon (青磁) is the jade-green porcelain of the Goryeo dynasty (918–1392). Key characteristics: ① Bisaek (翡色): the unique jade-green glaze color ② Sanggam inlay technique: designs are incised and filled with white/black slip — uniquely Korean ③ Nature motifs: cranes, clouds, lotus flowers. It reached its peak in the 12th century and represents a distinct aesthetic from Chinese porcelain."
+      },
+      "tags": ["고려청자", "상감기법", "비색", "고려", "Goryeo celadon", "sanggam"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "hist-010",
+      "q": {
+        "ko": "동학 농민 운동(1894)의 원인과 의의를 설명하시오.",
+        "en": "Explain the causes and significance of the Donghak Peasant Movement (1894)."
+      },
+      "a": {
+        "ko": "원인: 조선 말 탐관오리의 부패, 외세 침략(일본·청나라), 동학 사상(인내천: 사람이 곧 하늘) 확산. 전개: 전봉준의 지도 하에 농민군이 봉기하여 전주성을 점령. 의의: ① 반봉건·반외세의 민중운동 ② 갑오개혁(1894)의 계기 — 신분제 폐지 ③ 이후 근대 민족운동의 뿌리가 됨.",
+        "en": "Causes: Corruption of local officials, foreign encroachment (Japan, Qing China), and the spread of Donghak ideology (Innaecheon: 'humans are heaven'). Development: Peasant army under Jeon Bongjun rose up and captured Jeonju Castle. Significance: ① An anti-feudal, anti-foreign mass movement ② Triggered the Gabo Reform (1894) — abolition of the caste system (骨品制廢止) ③ Laid the groundwork for modern Korean nationalist movements."
+      },
+      "tags": ["동학농민운동", "전봉준", "갑오개혁", "조선말기", "Donghak", "peasant movement"],
+      "difficulty": "hard"
+    },
+    {
+      "id": "hist-011",
+      "q": {
+        "ko": "한국의 전통 음악인 판소리에 대해 설명하시오.",
+        "en": "Describe pansori, Korea's traditional narrative singing."
+      },
+      "a": {
+        "ko": "판소리는 한 명의 소리꾼(창자)이 북장단(고수)에 맞춰 소리(노래), 아니리(말), 발림(몸짓)으로 이야기를 전달하는 전통 공연예술입니다. 조선 후기에 형성되어 현재 춘향가, 심청가, 흥부가, 수궁가, 적벽가의 다섯 마당이 전승됩니다. 2003년 유네스코 인류무형문화유산으로 등재되었습니다.",
+        "en": "Pansori is a traditional Korean performing art in which a solo singer (sorikkun) narrates an epic story through song (sori), spoken word (aniri), and gesture (ballim), accompanied by a drummer (gosu). It developed in the late Joseon period. Five works survive today: Chunhyangga, Simcheongga, Heungbuga, Sugungga, and Jeokbyeokga. Inscribed on UNESCO's Intangible Cultural Heritage list in 2003."
+      },
+      "tags": ["판소리", "소리꾼", "유네스코", "전통예술", "pansori", "UNESCO", "Korean music"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "hist-012",
+      "q": {
+        "ko": "한복의 특징과 현대적 의미를 설명하시오.",
+        "en": "Describe the characteristics of Hanbok and its contemporary significance."
+      },
+      "a": {
+        "ko": "한복은 한국의 전통 의상으로, 특징으로는 ① 직선과 곡선의 조화 ② 저고리(상의)와 치마(여성)/바지(남성)로 구성 ③ 자연에서 추출한 천연 염색 색채 사용 ④ 여성 한복의 풍성한 치마 실루엣. 현대에는 설날·추석 등 명절과 결혼식에 주로 착용하며, 외국인 관광객들이 경복궁 등지에서 체험으로 즐기는 문화콘텐츠로도 부상했습니다.",
+        "en": "Hanbok is Korea's traditional attire. Key characteristics: ① Harmony of straight lines (jeogori top) and curved silhouettes (chima skirt) ② Consists of jeogori (top) + chima (skirt, women) or baji (trousers, men) ③ Vibrant colors derived from natural dyes ④ Women's billowing skirt silhouette. Today, Hanbok is mainly worn on Seollal, Chuseok, and at weddings. It has also become a popular cultural experience for foreign tourists at Gyeongbokgung Palace."
+      },
+      "tags": ["한복", "전통의상", "저고리", "Hanbok", "Korean traditional clothing"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "hist-013",
+      "q": {
+        "ko": "대한제국의 성립과 멸망 과정을 설명하시오.",
+        "en": "Explain the establishment and fall of the Korean Empire (Daehan Jeguk)."
+      },
+      "a": {
+        "ko": "1897년 고종이 자주 국가임을 선포하며 대한제국 수립. 근대화 개혁(광무개혁)을 추진하였으나, 1905년 을사조약으로 외교권을 빼앗기고, 1907년 헤이그 특사 사건으로 고종이 강제 퇴위됩니다. 1910년 한일병합조약으로 일본에 강제 병합되어 35년간의 일제강점기가 시작됩니다.",
+        "en": "In 1897, Emperor Gojong proclaimed the Korean Empire (Daehan Jeguk) to assert independence. Modernization reforms (Gwangmu Reform) followed, but the 1905 Eulsa Treaty stripped diplomatic sovereignty. After the 1907 Hague Secret Emissary Affair, Gojong was forced to abdicate. The Japan–Korea Annexation Treaty of 1910 ended the empire and began 35 years of Japanese colonial rule."
+      },
+      "tags": ["대한제국", "고종", "을사조약", "일제강점기", "Korean Empire", "Gojong", "annexation"],
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "categoryId": "destinations",
+  "label": { "ko": "주요 관광지", "en": "Major Tourist Destinations" },
+  "questions": [
+    {
+      "id": "dest-001",
+      "q": {
+        "ko": "경복궁의 역사와 주요 건물을 설명하시오.",
+        "en": "Describe the history and major structures of Gyeongbokgung Palace."
+      },
+      "a": {
+        "ko": "경복궁은 조선 태조(1392)가 한양 천도 후 1395년 창건한 정궁(법궁)입니다. '경복'은 '큰 복을 누리라'는 뜻. 임진왜란(1592) 때 소실 → 흥선대원군이 1865~1872년 중건. 주요 건물: ① 광화문: 정문 ② 근정전: 왕의 즉위식·조회 등 주요 행사 공간(국보) ③ 사정전: 왕의 집무실 ④ 경회루: 국빈 접대·연회용 누각(국보) ⑤ 향원정: 연못 위 정자.",
+        "en": "Gyeongbokgung was built in 1395 by King Taejo after moving the capital to Hanyang (Seoul). 'Gyeongbok' means 'great blessing.' Burned during the Imjin War (1592), it was rebuilt by the Regent Heungseon Daewongun in 1865–1872. Key buildings: ① Gwanghwamun Gate (main gate) ② Geunjeongjeon Throne Hall — for coronations and state ceremonies (National Treasure) ③ Sajeongjeon — the king's executive office ④ Gyeonghoeru Pavilion — for state banquets (National Treasure) ⑤ Hyangwonjeong — a picturesque pavilion over a pond."
+      },
+      "tags": ["경복궁", "조선", "서울", "Gyeongbokgung", "Seoul", "Joseon palace"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "dest-002",
+      "q": {
+        "ko": "제주도의 주요 관광자원과 특성을 설명하시오.",
+        "en": "Describe the major tourism resources and characteristics of Jeju Island."
+      },
+      "a": {
+        "ko": "제주도는 한국 최대 섬이자 독립된 도(道)로, 주요 관광자원: ① 한라산: 한국 최고봉(1,950m), 천연보호구역 ② 성산일출봉: 화산 분화구로 유네스코 세계자연유산 ③ 만장굴: 세계 최장급 용암동굴 ④ 해녀 문화 ⑤ 흑돼지, 갈치조림 등 지역 음식 ⑥ 올레길: 제주 해안 도보 트레일. 2007년 유네스코 세계자연유산, 세계지질공원 지정.",
+        "en": "Jeju is Korea's largest island and an independent province. Major tourism resources: ① Hallasan Mountain: Korea's highest peak (1,950m), natural reserve ② Seongsan Ilchulbong: volcanic crater — UNESCO World Natural Heritage ③ Manjanggul Cave: one of the world's longest lava tube cave systems ④ Haenyeo diving culture ⑤ Local cuisine: black pork, braised hairtail fish ⑥ Olle Trail: coastal walking paths. Designated UNESCO World Natural Heritage and Global Geopark in 2007."
+      },
+      "tags": ["제주도", "한라산", "성산일출봉", "유네스코", "Jeju", "Hallasan", "UNESCO Natural Heritage"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "dest-003",
+      "q": {
+        "ko": "경주의 주요 관광명소를 설명하시오.",
+        "en": "Describe the major tourist attractions of Gyeongju."
+      },
+      "a": {
+        "ko": "경주는 신라 천년 왕도로 '지붕 없는 박물관'이라 불립니다. 주요 명소: ① 불국사: 통일신라 불교 건축의 걸작, 석가탑·다보탑 위치, 유네스코 세계유산 ② 석굴암: 화강암 인공 석굴 사원, 유네스코 세계유산 ③ 첨성대: 동양 최고(最古) 천문대 ④ 대릉원: 신라 왕릉 고분군(천마총 포함) ⑤ 안압지(동궁과 월지): 신라 별궁 정원 연못.",
+        "en": "Gyeongju, the thousand-year capital of Silla, is called 'a museum without walls.' Key attractions: ① Bulguksa Temple: masterpiece of Unified Silla Buddhist architecture, home to Seokgatap and Dabotap pagodas — UNESCO World Heritage ② Seokguram Grotto: granite artificial cave temple — UNESCO World Heritage ③ Cheomseongdae Observatory: oldest surviving astronomical observatory in East Asia ④ Daereungwon Tumuli Park: Silla royal tombs including Cheonmachong ⑤ Anapji Pond (Donggung and Wolji): ornamental pond of the Silla secondary palace."
+      },
+      "tags": ["경주", "불국사", "첨성대", "신라", "Gyeongju", "Bulguksa", "Silla"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "dest-004",
+      "q": {
+        "ko": "서울의 주요 관광명소를 5가지 이상 설명하시오.",
+        "en": "Describe at least five major tourist attractions in Seoul."
+      },
+      "a": {
+        "ko": "① 경복궁: 조선 정궁, 매일 수문장 교대식 ② 북촌 한옥마을: 조선시대 양반 주거지, 한옥 체험 가능 ③ 인사동: 전통 공예품·미술품 거리 ④ 남산/N서울타워: 서울 전경 조망 ⑤ 동대문 디자인 플라자(DDP): 자하 하디드 설계의 현대 건축 ⑥ 명동: 쇼핑·음식 거리 ⑦ 광장시장: 전통 시장, 빈대떡·마약김밥 등 ⑧ 청계천: 복원된 도심 하천 산책로.",
+        "en": "① Gyeongbokgung Palace: Main Joseon palace, daily Changing of the Guard ceremony ② Bukchon Hanok Village: Joseon-era aristocratic neighborhood, hanok experience ③ Insadong: Traditional crafts and art street ④ Namsan/N Seoul Tower: panoramic city views ⑤ Dongdaemun Design Plaza (DDP): iconic modern architecture by Zaha Hadid ⑥ Myeongdong: Shopping and street food district ⑦ Gwangjang Market: Traditional market famous for bindaetteok (mung bean pancakes) and gimbap ⑧ Cheonggyecheon Stream: restored urban stream promenade."
+      },
+      "tags": ["서울", "경복궁", "북촌", "인사동", "Seoul", "Bukchon", "Insadong", "tourism"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "dest-005",
+      "q": {
+        "ko": "안동 하회마을의 특징과 관광 가치를 설명하시오.",
+        "en": "Describe the characteristics and tourism value of Andong Hahoe Village."
+      },
+      "a": {
+        "ko": "안동 하회마을은 풍산 류씨 집성촌으로 조선시대 양반 문화를 보존한 전통 마을입니다. 낙동강이 마을을 S자로 감아 흐르는 독특한 지형이 특징입니다. 유네스코 세계문화유산(2010). 주요 볼거리: ① 하회별신굿탈놀이 — 유네스코 무형문화유산 전 단계 ② 부용대: 마을 전경을 조망하는 절벽 ③ 류성룡(서애) 생가 — 임진왜란 기록 '징비록' 저자.",
+        "en": "Hahoe Village in Andong is a clan village of the Pungsan Ryu family, preserving Joseon-era Yangban (aristocratic) culture. Its distinctive geography — the Nakdong River wrapping around the village in an S-shape — gives it a naturally protected setting. UNESCO World Cultural Heritage (2010). Key attractions: ① Hahoe Byeolsingut Mask Dance — a UNESCO-listed folk performance ② Buyongdae Cliff — a panoramic viewpoint overlooking the village ③ Birthplace of Ryu Seong-ryong (Yu Seong-nyong) — author of 'Jingbirok,' the memoir of the Imjin War."
+      },
+      "tags": ["안동", "하회마을", "유네스코", "양반문화", "Andong", "Hahoe", "UNESCO"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "dest-006",
+      "q": {
+        "ko": "부산의 주요 관광지와 특색을 설명하시오.",
+        "en": "Describe the major tourist attractions and characteristics of Busan."
+      },
+      "a": {
+        "ko": "부산은 한국 제2의 도시이자 최대 항구도시입니다. 주요 관광지: ① 해운대 해수욕장: 한국 최대 해수욕장 ② 광안리 해수욕장 & 광안대교 ③ 자갈치 시장: 수산물 시장 ④ 감천문화마을: '한국의 마추픽추'로 불리는 색채 마을 ⑤ 국제시장: 한국전쟁 피란민 형성 재래시장 ⑥ 범어사: 신라시대 창건 사찰 ⑦ 부산 국제영화제(BIFF) 개최지.",
+        "en": "Busan is Korea's second-largest city and largest port city. Key attractions: ① Haeundae Beach: Korea's most famous beach ② Gwangalli Beach and Gwangan Bridge ③ Jagalchi Market: Korea's largest fish market ④ Gamcheon Cultural Village: nicknamed 'Korea's Machu Picchu' for its colorful hillside homes ⑤ Gukje Market: traditional market formed by Korean War refugees ⑥ Beomeosa Temple: a temple founded in the Silla period ⑦ Host city of the Busan International Film Festival (BIFF)."
+      },
+      "tags": ["부산", "해운대", "감천문화마을", "자갈치", "Busan", "Haeundae", "Gamcheon"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "dest-007",
+      "q": {
+        "ko": "한국의 대표적인 국립공원 3곳의 특징을 설명하시오.",
+        "en": "Describe the characteristics of three major national parks in Korea."
+      },
+      "a": {
+        "ko": "① 설악산 국립공원(강원도): 최고봉 대청봉(1,708m), 단풍·케이블카·울산바위로 유명, 유네스코 생물권 보전지역 ② 지리산 국립공원(경남·전남·전북): 한국 최초 국립공원(1967), 최고봉 천왕봉(1,915m), 노고단, 뱀사골 계곡 ③ 한라산 국립공원(제주): 한국 최고봉(1,950m), 백록담(정상 분화구 호수), 유네스코 세계자연유산.",
+        "en": "① Seoraksan National Park (Gangwon): Highest peak Daecheongbong (1,708m), famous for autumn foliage, cable car, and Ulsanbawi Rock — UNESCO Biosphere Reserve ② Jirisan National Park (South Gyeongsang/Jeonra): Korea's first national park (1967), highest peak Cheonwangbong (1,915m), Nogodan Plateau, Baem-sagol Valley ③ Hallasan National Park (Jeju): Korea's highest peak (1,950m), Baengnoktam crater lake at the summit — UNESCO World Natural Heritage."
+      },
+      "tags": ["국립공원", "설악산", "지리산", "한라산", "national parks", "Seoraksan", "Jirisan", "Hallasan"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "dest-008",
+      "q": {
+        "ko": "전주 한옥마을의 특징과 관광 매력을 설명하시오.",
+        "en": "Describe the characteristics and tourism appeal of Jeonju Hanok Village."
+      },
+      "a": {
+        "ko": "전주 한옥마을은 700여 채의 한옥이 밀집한 도심 속 전통 마을로 전라북도 전주시에 위치합니다. 특징: ① 조선시대 전주는 전라도 행정 중심지이자 조선 왕실(풍패지향)의 발원지 ② 한복 체험, 한식, 전통 공예 체험 가능 ③ 한국 최대 한옥 밀집 지역 ④ 인근 경기전: 태조 이성계 어진(초상화) 보관 ⑤ 전주 비빔밥, 콩나물국밥 등 음식 관광지로도 유명.",
+        "en": "Jeonju Hanok Village is a dense cluster of over 700 hanok (traditional houses) in the heart of Jeonju city, Jeollabuk-do. Key features: ① Jeonju was the administrative center of Jeolla Province and the birthplace of the Joseon royal Jeonju Yi clan ② Visitors can experience Hanbok rental, traditional cuisine, and craft workshops ③ Korea's largest concentration of hanok ④ Gyeonggijeon Shrine nearby: houses the portrait of founding king Taejo Yi ⑤ Famous food destination: Jeonju bibimbap and soybean sprout soup (kongnameul gukbap)."
+      },
+      "tags": ["전주", "한옥마을", "비빔밥", "경기전", "Jeonju", "Hanok Village", "bibimbap"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "dest-009",
+      "q": {
+        "ko": "DMZ(비무장지대)의 위치와 관광지로서의 의미를 설명하시오.",
+        "en": "Explain the location and significance of the DMZ (Demilitarized Zone) as a tourist destination."
+      },
+      "a": {
+        "ko": "DMZ는 1953년 한국전쟁 정전협정으로 설정된 남북한 군사분계선(38선 부근) 양쪽 2km씩의 비무장 완충지대입니다. 관광 의미: ① 분단의 역사적 현장으로 역사·평화 교육 공간 ② 판문점(공동경비구역): 남북 대화 장소, 2019년 트럼프-김정은 만남 장소 ③ 도라산 전망대: 북한 개성 조망 가능 ④ 제3 땅굴 등 안보 관광 ⑤ 인적이 드물어 천연기념물인 두루미, 반달가슴곰 등 희귀 야생동물 서식지.",
+        "en": "The DMZ is the 4km-wide buffer zone (2km on each side of the Military Demarcation Line near the 38th parallel), established by the 1953 Korean War Armistice Agreement. Tourism significance: ① A living historical site for peace education and understanding the Korean division ② Panmunjom (JSA – Joint Security Area): venue for inter-Korean talks; site of the 2019 Trump–Kim meeting ③ Dora Observatory: viewpoint toward Kaesong, North Korea ④ Security tourism sites like the 3rd Infiltration Tunnel ⑤ A wildlife sanctuary for red-crowned cranes, Asiatic black bears, and other rare species due to minimal human presence."
+      },
+      "tags": ["DMZ", "비무장지대", "판문점", "안보관광", "Korean DMZ", "Panmunjom", "peace tourism"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "dest-010",
+      "q": {
+        "ko": "인천국제공항과 한국의 관문 도시로서 인천의 관광 자원을 설명하시오.",
+        "en": "Describe Incheon International Airport and Incheon's tourism resources as Korea's gateway city."
+      },
+      "a": {
+        "ko": "인천국제공항은 세계 최고 수준의 서비스 공항으로 여러 해 연속 세계 최우수 공항상 수상(Skytrax). 관광 자원: ① 월미도: 인천 대표 관광지, 놀이공원·바다 전망 ② 강화도: 역사 유적(고인돌 유네스코 세계유산, 강화 선원사, 마니산 참성단) ③ 차이나타운: 한국 최초 및 최대의 중국인 거주지 ④ 인천 개항장 문화지구: 개항기(1883) 역사 건축물 ⑤ 송도 국제도시: 현대적 스마트시티.",
+        "en": "Incheon International Airport is one of the world's best airports, having won multiple Skytrax 'World's Best Airport' awards. Incheon's tourism resources: ① Wolmido Island: amusement rides and ocean views ② Ganghwa Island: rich in historical sites (dolmens — UNESCO World Heritage, Seonwonsa, Manisan's Chamseongdan altar) ③ Chinatown: Korea's first and largest Chinese community ④ Incheon Open Port Cultural District: well-preserved architecture from the 1883 port opening ⑤ Songdo International City: a modern smart city development."
+      },
+      "tags": ["인천", "인천공항", "강화도", "차이나타운", "Incheon", "Incheon Airport", "Ganghwa"],
+      "difficulty": "medium"
+    }
+  ]
+}

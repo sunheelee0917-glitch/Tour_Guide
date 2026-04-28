@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>관광통역안내사 2026 면접 준비 | Tour Guide Exam Prep</title>
+  <meta name="description" content="2026 관광통역안내사 면접시험 대비 Q&A 학습 서비스 — Korean Tourism Interpreter Guide exam preparation">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-left">
+    <a class="logo" id="nav-home"><span>🗺️</span> <span id="logo-text">면접 준비</span></a>
+    <nav class="header-nav">
+      <button id="nav-mock">🎙️ <span class="nav-mock-label">모의 면접</span></button>
+      <button id="nav-favorites">★ <span class="nav-fav-label">즐겨찾기</span></button>
+    </nav>
+  </div>
+  <div class="header-right">
+    <span id="overall-progress"></span>
+    <button id="lang-toggle">EN</button>
+  </div>
+</header>
+
+<main>
+  <!-- ── Home view ─────────────────────────────────────────────────── -->
+  <div class="view active" id="view-home">
+    <div class="home-header">
+      <h1 id="home-title">2026 관광통역안내사 면접 준비</h1>
+      <p id="home-subtitle">카테고리를 선택하여 플래시카드 학습을 시작하세요</p>
+    </div>
+    <div class="home-actions">
+      <button class="btn-mock" id="home-btn-mock">
+        🎙️ <span id="mock-btn-label">모의 면접 시작</span>
+      </button>
+      <button class="btn-favorites" id="home-btn-favorites">
+        ★ <span id="fav-btn-label">즐겨찾기 보기</span>
+      </button>
+    </div>
+    <div id="category-grid"></div>
+  </div>
+
+  <!-- ── Practice view ──────────────────────────────────────────────── -->
+  <div class="view" id="view-practice">
+    <div class="practice-header">
+      <span id="practice-cat-label"></span>
+      <button class="btn-back" id="btn-back-home">← <span id="back-label">홈으로</span></button>
+    </div>
+
+    <div class="progress-wrap">
+      <div class="progress-bar-track">
+        <div class="progress-bar-fill" id="practice-progress-bar"></div>
+      </div>
+      <span id="practice-progress-text">0 / 0</span>
+    </div>
+
+    <div class="search-filter-row">
+      <input type="search" id="practice-search" placeholder="🔍 검색 / Search...">
+      <div id="difficulty-filter"></div>
+    </div>
+
+    <div id="card-area">
+      <div class="card-wrapper">
+        <div class="flashcard" id="flashcard">
+          <!-- Front: Question -->
+          <div class="card-face card-front">
+            <div class="card-meta">
+              <span id="card-number"></span>
+              <span class="difficulty-badge" id="card-difficulty"></span>
+            </div>
+            <p id="card-question"></p>
+          </div>
+          <!-- Back: Answer -->
+          <div class="card-face card-back">
+            <div class="card-meta">
+              <span id="card-number-back"></span>
+              <span class="answer-label" id="answer-label">정답</span>
+            </div>
+            <p id="card-answer"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-actions">
+        <button class="btn-secondary" id="btn-prev">◀ <span id="prev-label">이전</span></button>
+        <button class="btn-primary" id="btn-reveal"><span id="reveal-label">정답 보기</span></button>
+        <button class="btn-primary" id="btn-next" style="display:none"><span id="next-label">다음 문제</span> ▶</button>
+        <button class="btn-known" id="btn-known" style="display:none">✓ <span id="known-label">알았어요</span></button>
+        <button id="btn-fav" title="즐겨찾기">☆</button>
+      </div>
+
+      <p class="keyboard-hint" id="keyboard-hint">Space: 정답/다음 · ←→: 탐색 · K: 완료 표시 · Shift+D: 디버그</p>
+    </div>
+  </div>
+
+  <!-- ── Mock Interview view ────────────────────────────────────────── -->
+  <div class="view" id="view-mock">
+    <div class="mock-header">
+      <h2 id="mock-title">🎙️ 모의 면접</h2>
+      <div class="mock-meta">
+        <span id="mock-question-num"></span>
+        <span id="mock-timer">02:00</span>
+      </div>
+    </div>
+
+    <div id="mock-card-area">
+      <div class="card-wrapper">
+        <div class="flashcard" id="mock-flashcard">
+          <div class="card-face card-front">
+            <div class="card-meta">
+              <span id="mock-q-num-badge"></span>
+              <span id="mock-diff-badge" class="difficulty-badge"></span>
+            </div>
+            <p id="mock-question"></p>
+          </div>
+          <div class="card-face card-back">
+            <div class="card-meta">
+              <span></span>
+              <span class="answer-label" id="mock-answer-label">정답</span>
+            </div>
+            <p id="mock-answer"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mock-actions">
+      <button class="btn-primary" id="mock-btn-reveal"><span id="mock-reveal-label">정답 보기</span></button>
+      <button class="btn-primary" id="mock-btn-next" style="display:none"><span id="mock-next-label">다음 문제</span> ▶</button>
+      <button class="btn-stop" id="mock-btn-stop"><span id="mock-stop-label">면접 종료</span></button>
+    </div>
+
+    <p class="keyboard-hint">Space: 정답/다음</p>
+  </div>
+
+  <!-- ── Favorites view ─────────────────────────────────────────────── -->
+  <div class="view" id="view-favorites">
+    <div class="favorites-header">
+      <h2 id="favorites-title">★ 즐겨찾기</h2>
+    </div>
+    <p id="favorites-empty" style="display:none">즐겨찾기한 문항이 없습니다. 학습 중 ☆ 버튼으로 추가하세요.</p>
+    <div id="favorites-list"></div>
+  </div>
+</main>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

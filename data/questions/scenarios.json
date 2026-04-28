@@ -1,0 +1,123 @@
+{
+  "categoryId": "scenarios",
+  "label": { "ko": "실전 상황 대응", "en": "Practical Scenarios" },
+  "questions": [
+    {
+      "id": "scen-001",
+      "q": {
+        "ko": "관광 중 관광객이 여권을 분실했을 때 안내사로서 어떻게 대처하겠습니까?",
+        "en": "As a guide, how would you handle a situation where a tourist loses their passport during a tour?"
+      },
+      "a": {
+        "ko": "① 즉시 침착하게 상황을 파악하고 관광객을 안심시킵니다. ② 분실 장소로 돌아가 찾아보거나 분실물 센터에 신고합니다. ③ 가까운 경찰서에 분실 신고 — 신고 확인서를 받습니다. ④ 해당 국가 대사관/영사관에 연락하여 여권 재발급 절차를 안내합니다(서울: 각국 대사관 소재). ⑤ 여행사에 상황을 보고하고 일정 조정을 협의합니다. ⑥ 필요 시 관광불편신고센터(1330)에 도움을 요청합니다.",
+        "en": "① Stay calm, assess the situation, and reassure the tourist. ② Return to the last known location and check any lost-and-found. ③ File a report at the nearest police station and obtain a loss report (분실신고확인서). ④ Contact the tourist's embassy or consulate in Seoul for passport reissuance procedures. ⑤ Report the situation to your travel agency and discuss itinerary adjustments. ⑥ If needed, call the Tourist Helpline (1330) for multilingual support."
+      },
+      "tags": ["여권분실", "분실물", "대사관", "passport lost", "embassy", "emergency"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "scen-002",
+      "q": {
+        "ko": "관광객이 식중독 증상을 보일 때 대응 방법을 설명하시오.",
+        "en": "Explain how to respond when a tourist shows symptoms of food poisoning."
+      },
+      "a": {
+        "ko": "① 증상(구역질, 구토, 복통, 발열 등)을 확인하고 증상의 심각도를 파악합니다. ② 휴식을 취하게 하고 수분을 보충합니다. ③ 증상이 심각하면 즉시 119에 신고하거나 가까운 병원으로 이송합니다. ④ 여행자 보험 가입 여부를 확인하고 보험사에 연락합니다. ⑤ 의심되는 음식이나 식당 정보를 메모합니다(이후 신고 대비). ⑥ 여행사에 상황을 보고합니다. ⑦ 관광불편신고센터(1330) 또는 외국인 전용 의료통역 서비스를 활용합니다.",
+        "en": "① Check symptoms (nausea, vomiting, abdominal pain, fever) and assess severity. ② Have the tourist rest and hydrate with water or electrolytes. ③ If symptoms are severe, call 119 (emergency) or transport to the nearest hospital immediately. ④ Check for travel insurance and contact the insurer. ⑤ Note the suspected food/restaurant for potential reporting. ⑥ Report to the travel agency. ⑦ Use the 1330 Tourist Helpline or medical interpretation services available for foreign visitors."
+      },
+      "tags": ["식중독", "응급처치", "119", "food poisoning", "medical emergency", "119"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "scen-003",
+      "q": {
+        "ko": "관광객이 현지 음식 문화(예: 개고기)에 대해 부정적인 반응을 보일 때 어떻게 대응하겠습니까?",
+        "en": "How would you respond if a tourist reacts negatively to a local food culture (e.g., dog meat consumption)?"
+      },
+      "a": {
+        "ko": "① 관광객의 감정을 먼저 인정하고 불편함을 공감합니다. ② 문화 상대주의적 시각으로 중립적으로 설명합니다: '모든 문화는 서로 다른 음식 전통을 가지고 있습니다.' ③ 한국에서도 개고기 문화는 점차 감소하는 추세임을 알립니다. ④ 관광객에게 먹도록 강요하거나 비하하지 않습니다. ⑤ 다양한 한국 음식 중 관광객이 즐길 수 있는 선택지를 안내합니다.",
+        "en": "① First acknowledge the tourist's feelings and empathize with their discomfort. ② Explain from a culturally relative perspective, neutrally: 'Every culture has different food traditions.' ③ Inform them that the dog meat culture is gradually declining in Korea as well. ④ Never pressure the tourist to eat it or disparage their view. ⑤ Guide them toward other Korean dishes they can comfortably enjoy."
+      },
+      "tags": ["문화 차이", "음식문화", "문화상대주의", "cultural difference", "food culture", "sensitivity"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "scen-004",
+      "q": {
+        "ko": "관광 버스에서 관광객이 소지품을 도난당했을 때의 대응 절차를 설명하시오.",
+        "en": "Describe the procedure for handling a theft incident on a tour bus."
+      },
+      "a": {
+        "ko": "① 즉시 버스 운전기사에게 알리고 버스를 정차시킵니다. ② 모든 승객이 소지품을 확인하도록 요청합니다(추가 피해 확인). ③ 피해 관광객의 분실 물품 목록을 작성합니다. ④ 가까운 경찰서에 신고 — 도난신고확인서를 발급받습니다. ⑤ 여행사 및 보험사에 신고합니다. ⑥ CCTV가 있는 경우 경찰에 확인을 요청합니다. ⑦ 관광객에게 향후 귀중품 관리 방법을 안내합니다(호텔 금고 사용 권장).",
+        "en": "① Immediately inform the bus driver and stop the bus. ② Ask all passengers to check their belongings (assess full extent of theft). ③ Document the stolen items with the affected tourist. ④ File a report at the nearest police station and obtain a theft report confirmation. ⑤ Report to the travel agency and insurance company. ⑥ Request police review of any available CCTV footage. ⑦ Advise the tourist on safeguarding valuables going forward (recommend using hotel safe)."
+      },
+      "tags": ["도난", "분실신고", "경찰", "theft", "police report", "tour bus"],
+      "difficulty": "medium"
+    },
+    {
+      "id": "scen-005",
+      "q": {
+        "ko": "관광객이 투어 중 쇼핑 시간에 불만을 표시할 때 어떻게 대처하겠습니까?",
+        "en": "How would you handle a tourist who expresses dissatisfaction with shopping stops during the tour?"
+      },
+      "a": {
+        "ko": "① 관광객의 불만을 충분히 경청하고 공감합니다. ② 사전 투어 일정에 쇼핑이 포함되어 있었는지 확인합니다. ③ 쇼핑을 강요하지 않음을 명확히 알립니다: '구매는 자유입니다.' ④ 쇼핑을 원하지 않는 분들을 위해 휴식 공간이나 대안 활동을 제안합니다. ⑤ 쇼핑 시간을 조정할 수 없는 경우 여행사에 피드백으로 전달하겠다고 안내합니다. ⑥ 관광객의 전반적인 만족도를 높이기 위해 추가적인 관광 정보를 제공합니다.",
+        "en": "① Listen carefully to the tourist's complaint and show empathy. ② Confirm whether shopping stops were included in the advance itinerary. ③ Clearly state that no purchase is required: 'Shopping is entirely optional.' ④ Offer a rest area or alternative activity for those not interested in shopping. ⑤ If the schedule cannot be adjusted, let the tourist know you will convey their feedback to the agency. ⑥ Provide extra sightseeing information to improve their overall satisfaction."
+      },
+      "tags": ["쇼핑불만", "관광객민원", "고객응대", "shopping complaint", "tourist satisfaction", "customer service"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "scen-006",
+      "q": {
+        "ko": "관광지에서 관광객이 갑자기 쓰러졌을 때의 응급 대응 절차를 설명하시오.",
+        "en": "Describe the emergency response procedure when a tourist suddenly collapses at a tourist site."
+      },
+      "a": {
+        "ko": "① 즉시 의식 및 호흡을 확인합니다. ② 119에 신고하고(위치·상태 전달) 주변에 도움을 요청합니다. ③ AED(자동제세동기)가 있으면 사용 준비 — 많은 관광지에 비치. ④ 의식이 없고 호흡이 없으면 CPR(심폐소생술)을 시작합니다. ⑤ 의식이 있으면 편안한 자세로 눕히고 안심시킵니다. ⑥ 구급대원 도착 시 상황을 전달하고 병원에 동행합니다. ⑦ 여행사와 보험사에 즉시 연락합니다.",
+        "en": "① Immediately check for consciousness and breathing. ② Call 119 (give location and patient condition) and ask bystanders for help. ③ Locate the nearest AED (Automated External Defibrillator) — many tourist sites have them. ④ If unconscious and not breathing, begin CPR immediately. ⑤ If conscious, lay them in a comfortable position and reassure them. ⑥ Brief the paramedics on arrival and accompany the tourist to hospital. ⑦ Immediately notify the travel agency and travel insurance company."
+      },
+      "tags": ["응급상황", "CPR", "119", "AED", "medical emergency", "first aid", "tourist collapse"],
+      "difficulty": "hard"
+    },
+    {
+      "id": "scen-007",
+      "q": {
+        "ko": "관광지에서 관광객들이 사진 촬영 금지 구역에서 촬영하려 할 때 어떻게 안내하겠습니까?",
+        "en": "How would you handle a situation where tourists try to take photos in a restricted area?"
+      },
+      "a": {
+        "ko": "① 촬영 금지 이유를 친절하고 명확하게 설명합니다: '이 구역은 문화재 보호/개인정보 보호/종교적 이유로 촬영이 금지되어 있습니다.' ② 관련 법규(문화재보호법 등)를 간략히 알립니다. ③ 대신 촬영 가능한 구역과 촬영 명소를 안내합니다. ④ 감정적으로 대응하지 않고 이해를 구하는 방식으로 안내합니다. ⑤ 안내표지판(금지 표시)을 함께 확인시켜 줍니다.",
+        "en": "① Politely and clearly explain the reason for the restriction: 'Photography is prohibited here to protect cultural heritage / for privacy reasons / out of religious respect.' ② Briefly mention the relevant regulation (e.g., Cultural Heritage Protection Act). ③ Direct them to designated photography spots and photogenic areas nearby. ④ Remain calm and non-confrontational — seek understanding rather than enforcement. ⑤ Show them the posted signs to confirm the rule is official."
+      },
+      "tags": ["촬영금지", "문화재보호법", "관광규칙", "photo restriction", "Cultural Heritage Protection", "tourist rules"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "scen-008",
+      "q": {
+        "ko": "관광통역안내사로서 관광객에게 한국의 음식 문화를 소개할 때 어떻게 하겠습니까?",
+        "en": "As a tourism interpreter-guide, how would you introduce Korean food culture to tourists?"
+      },
+      "a": {
+        "ko": "① 한국 음식의 특징을 소개합니다: 발효음식(김치, 된장, 간장), 반찬 문화, 비빔밥처럼 재료를 섞어 먹는 방식. ② 식사 예절을 안내합니다: 어른이 먼저 수저를 드신 후 시작, 술은 두 손으로 받기 등. ③ 알레르기나 채식주의자를 위한 선택지를 미리 파악합니다. ④ 지역별 특색 음식을 소개합니다(전주 비빔밥, 부산 돼지국밥 등). ⑤ 관광객의 국적과 식문화 배경에 맞게 설명을 조율합니다. ⑥ 길거리 음식(떡볶이, 순대, 어묵 등) 체험도 추천합니다.",
+        "en": "① Introduce key characteristics of Korean food: fermented foods (kimchi, doenjang, ganjang), the side dish (banchan) culture, and mixing-based dishes like bibimbap. ② Brief tourists on dining etiquette: wait for elders to lift their utensils first; accept drinks with two hands. ③ Pre-identify options for allergy sufferers and vegetarians. ④ Highlight regional specialties (Jeonju bibimbap, Busan pork rice soup). ⑤ Tailor explanations to the tourists' nationalities and food cultures. ⑥ Recommend street food experiences: tteokbokki, sundae, eomuk."
+      },
+      "tags": ["한국음식", "식문화", "김치", "비빔밥", "Korean food", "food culture", "kimchi", "bibimbap"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "scen-009",
+      "q": {
+        "ko": "관광객이 환전을 요청할 때 어떻게 안내하겠습니까?",
+        "en": "How would you advise a tourist who asks about currency exchange?"
+      },
+      "a": {
+        "ko": "① 한국 화폐인 원화(KRW, ₩)를 소개합니다. ② 환전 방법 안내: 공항 환전소(편리하나 환율 불리), 시중 은행(합리적 환율), 환전 전문점(명동·동대문 환율 우대). ③ ATM 이용 시 국제카드(VISA, Mastercard) 사용 가능함을 알립니다. ④ 환전 시 여권 지참이 필요한 경우가 있음을 알립니다. ⑤ 소규모 전통시장은 현금 선호, 편의점·대형마트는 카드 사용 가능. ⑥ 환율은 매일 변동되므로 공식 환율(기준환율)을 참고하도록 안내합니다.",
+        "en": "① Introduce the Korean currency: Won (KRW, ₩). ② Explain exchange options: airport kiosks (convenient but poorer rates), commercial banks (reasonable rates), dedicated exchange shops (Myeongdong/Dongdaemun offer better rates). ③ Inform them that international cards (VISA, Mastercard) work at most ATMs. ④ Note that some banks require a passport for currency exchange. ⑤ Traditional markets prefer cash; convenience stores and large retailers accept cards. ⑥ Remind them exchange rates fluctuate daily — they can check the official rate online."
+      },
+      "tags": ["환전", "원화", "KRW", "currency exchange", "Korean Won", "ATM"],
+      "difficulty": "easy"
+    }
+  ]
+}
